@@ -3,7 +3,7 @@ import ErrorCatalogo from "./ErrorCatalogo.jsx";
 import CatalogoVacio from "./CatalogoVacio.jsx";
 import TarjetaProducto from "./TarjetaProducto.jsx";
 
-function Catalogo({ productos, cargando, error, onReintentar, onAgregar, onVerFicha }) {
+function Catalogo({ productos, cargando, error, onReintentar, onAgregar }) {
     if (cargando) return <Cargando />;
     if (error !== "") return <ErrorCatalogo mensaje={error} onReintentar={onReintentar} />;
     if (productos.length === 0) return <CatalogoVacio />;
@@ -15,7 +15,6 @@ function Catalogo({ productos, cargando, error, onReintentar, onAgregar, onVerFi
                     key={producto.id}
                     producto={producto}
                     onAgregar={onAgregar}
-                    onVerFicha={onVerFicha}
                 />
             ))}
         </main>

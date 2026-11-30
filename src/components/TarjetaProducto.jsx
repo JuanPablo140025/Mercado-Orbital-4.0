@@ -1,4 +1,6 @@
-function TarjetaProducto({ producto, onAgregar, onVerFicha }) {
+import { Link } from "react-router";
+
+function TarjetaProducto({ producto, onAgregar }) {
     return (
         <article className="tarjeta">
             <img src={producto.imagen} alt={producto.nombre} className="tarjeta-imagen" />
@@ -9,11 +11,9 @@ function TarjetaProducto({ producto, onAgregar, onVerFicha }) {
                 <button className="boton-agregar" onClick={() => onAgregar(producto)}>
                     Agregar al carrito
                 </button>
-                {onVerFicha && (
-                    <button className="boton-ficha" onClick={() => onVerFicha(producto.id)}>
-                        Ver ficha
-                    </button>
-                )}
+                <Link to={`/producto/${producto.id}`} className="boton-ficha">
+                    Ver ficha
+                </Link>
             </div>
         </article>
     );

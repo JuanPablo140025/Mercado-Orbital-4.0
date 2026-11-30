@@ -2,7 +2,9 @@ import { Link } from "react-router";
 import OfertaRelampago from "../components/OfertaRelampago.jsx";
 import Catalogo from "../components/Catalogo.jsx";
 
-function PaginaInicio({ productos, cargando, error, onReintentar, onAgregar, onVerFicha }) {
+// Ya viene lista. Es la portada de la tienda: bienvenida de Nova, oferta relámpago y los primeros cuatro repuestos.
+// Recibe las mismas props que Catalogo y se las pasa. El catálogo completo está en /catalogo.
+function PaginaInicio({ productos, cargando, error, onReintentar, onAgregar }) {
     return (
         <>
             <section className="bienvenida">
@@ -13,6 +15,7 @@ function PaginaInicio({ productos, cargando, error, onReintentar, onAgregar, onV
                 </div>
             </section>
 
+            {/* L1, Tarea, Ticket 1 */}
             <OfertaRelampago />
 
             <section>
@@ -24,7 +27,6 @@ function PaginaInicio({ productos, cargando, error, onReintentar, onAgregar, onV
                     error={error}
                     onReintentar={onReintentar}
                     onAgregar={onAgregar}
-                    onVerFicha={onVerFicha}
                 />
 
                 <Link to="/catalogo" className="enlace-catalogo">Ver catálogo completo</Link>
