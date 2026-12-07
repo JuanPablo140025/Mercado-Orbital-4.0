@@ -1,5 +1,7 @@
 import { NavLink } from "react-router";
 import RelojEstacion from "./RelojEstacion.jsx";
+import SelectorTema from "./SelectorTema.jsx";
+import ResumenNave from "./ResumenNave.jsx";
 
 function Encabezado({ totalUnidades, onAbrirCarrito }) {
     return (
@@ -17,8 +19,14 @@ function Encabezado({ totalUnidades, onAbrirCarrito }) {
                 <NavLink to="/">Inicio</NavLink>
                 <NavLink to="/catalogo">Catálogo</NavLink>
                 <NavLink to="/taller">Taller</NavLink>
+                <NavLink to="/planetas">Planetas</NavLink>
                 <NavLink to="/hangar">Hangar</NavLink>
             </nav>
+
+            <div className="encabezado-extras">
+                <ResumenNave />
+                <SelectorTema />
+            </div>
 
             <button className="boton-carrito" onClick={onAbrirCarrito}>
                 Carrito <span className="contador">{totalUnidades}</span>
@@ -28,4 +36,5 @@ function Encabezado({ totalUnidades, onAbrirCarrito }) {
 }
 
 export default Encabezado;
+
 

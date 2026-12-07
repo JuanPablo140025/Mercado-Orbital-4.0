@@ -3,6 +3,9 @@ import { Routes, Route } from "react-router";
 import PaginaInicio from "./pages/PaginaInicio.jsx";
 import PaginaCatalogo from "./pages/PaginaCatalogo.jsx";
 import PaginaTaller from "./pages/PaginaTaller.jsx";
+import PaginaConstructor from "./pages/PaginaConstructor.jsx";
+import PaginaPlanetas from "./pages/PaginaPlanetas.jsx";
+import PaginaDetallePlaneta from "./pages/PaginaDetallePlaneta.jsx";
 import PaginaProducto from "./pages/PaginaProducto.jsx";
 import PaginaNoEncontrada from "./pages/PaginaNoEncontrada.jsx";
 import PaginaHangar from "./pages/PaginaHangar.jsx";
@@ -139,6 +142,9 @@ function App() {
                         }
                     />
                     <Route path="taller" element={<PaginaTaller />} />
+                    <Route path="taller/constructor" element={<PaginaConstructor />} />
+                    <Route path="planetas" element={<PaginaPlanetas />} />
+                    <Route path="planetas/:id" element={<PaginaDetallePlaneta />} />
                     <Route
                         path="producto/:id"
                         element={<PaginaProducto productos={productos} onAgregar={agregarAlCarrito} />}
@@ -168,4 +174,3 @@ function App() {
 }
 
 export default App;
-

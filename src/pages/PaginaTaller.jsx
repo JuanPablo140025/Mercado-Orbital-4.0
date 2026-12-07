@@ -1,3 +1,9 @@
+import { Link } from "react-router";
+import "./PaginaConstructor.css";
+
+// Ya viene lista. Página estática: no recibe props ni tiene estado.
+// Esta semana suma un enlace al Constructor de naves.
+// Las imágenes de los servicios son las mismas de los repuestos: motor, escudo y radar.
 function PaginaTaller() {
     return (
         <section className="taller">
@@ -9,6 +15,7 @@ function PaginaTaller() {
                         Kuma es el robot araña de Nova. Con sus ocho patas sostiene la nave, revisa cada pieza y
                         anota qué cambió. El taller queda en el Hangar 3 de la Estación Umbral.
                     </p>
+                    <Link to="/taller/constructor" className="boton-constructor">Construir una nave</Link>
                 </div>
             </div>
 
@@ -34,4 +41,3 @@ function PaginaTaller() {
 }
 
 export default PaginaTaller;
-
